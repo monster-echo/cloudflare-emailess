@@ -1,0 +1,23 @@
+name = "textgenie-api"
+main = "src/index.js"
+compatibility_date = "2025-10-16"
+
+# D1 Database binding (same as email worker)
+[[d1_databases]]
+binding = "DB"
+database_name = "textgenie-db"
+database_id = "8f0b2f9a-010a-43f0-bd06-ce77bd00e73b"
+
+# Custom domain (optional)
+# routes = [
+#   { pattern = "api.textgenie.chat/*", zone_name = "textgenie.chat" }
+# ]
+
+# Environment variables
+[vars]
+DOMAIN = "textgenie.chat"
+
+# Development settings
+[dev]
+port = 8787
+local_protocol = "http"

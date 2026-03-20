@@ -1,0 +1,13 @@
+name = "textgenie-email-worker"
+main = "src/index.js"
+compatibility_date = "2025-10-16"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "textgenie-db"
+database_id = "8f0b2f9a-010a-43f0-bd06-ce77bd00e73b"
+
+# Environment variables
+[vars]
+DOMAIN = "textgenie.chat"
